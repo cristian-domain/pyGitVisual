@@ -7,4 +7,9 @@ void main() {
   double lado = 5;
   double areaCuadrado = lado * lado;
   print("El area del cuadrado de lado $lado es: $areaCuadrado");
+
+  // Área del triángulo (Alex)
+  double base = 6, altura = 4;
+  print("El area del triangulo es: ${(base * altura) / 2}");
+
 }
